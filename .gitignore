@@ -1,0 +1,16 @@
+# Raw exports, public datasets and audio clips stay local
+raw/
+*.mp3
+*.zip
+My Spotify Library.csv
+
+# Only the cleaned, anonymised tables are published
+data/*
+!data/public/
+
+results/v1_real_features_only/
+results/*log*.txt
+*.command
+
+.DS_Store
+__pycache__/
