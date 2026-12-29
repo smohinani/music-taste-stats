@@ -2,15 +2,28 @@
 
 A statistical and machine learning profile of my Spotify library: 4,558 tracks across Liked Songs and 31 playlists. The project applies the methods from UCSB PSTAT 131 (Statistical Machine Learning) and UCLA CS97 (Machine Learning in Python) to a dataset I care about.
 
-**[Full report with charts](results/report.html)** (download and open in a browser)
+**Live site: [smohinani.github.io/music-taste-stats](https://smohinani.github.io/music-taste-stats/)**
+- **[Listening report](https://smohinani.github.io/music-taste-stats/results/listening/report_listening.html)**: ten years of streaming history (200,973 plays) and a skip-prediction model
+- **[Library report](https://smohinani.github.io/music-taste-stats/results/report.html)**: what is in my library and what makes a song "liked"
 
 ## Headline findings
+
+### Library
 
 - **My taste has moved toward ambient and acoustic music.** Songs released 2024 to 2026 average energy 0.36 and acousticness 0.62, against 0.73 and 0.16 for 2010 to 2012 releases.
 - **Ambient and Liked Songs are separate worlds.** None of the roughly 1,000 ambient tracks are in Liked Songs.
 - **What makes a song "liked" is stable across both versions of the analysis.** Liked songs are newer (odds ratio 1.84 per standard deviation of release year), lower energy (0.64), more acoustic (1.26) and more vocal. A plain logistic regression does almost as well as random forests and boosting, so the relationship is close to linear.
 - **Workout playlists are about loudness, not tempo.** Tempo and energy add nothing once loudness is in the model.
 - **Playlist style is recognisable from sound.** A random forest identifies the playlist group 78% of the time against a 52% baseline.
+
+### Listening history (2016 to 2026)
+
+- **6,270 hours across 200,973 plays.** Listening grew from 20 hours in 2016 to 1,259 in 2025, and moved from Hong Kong (over 92% of listening through 2020) to the US (Hong Kong under 6% every year since 2022).
+- **From replaying to exploring.** My top 50 songs took 87% of listening time in 2016 and 8% in 2026.
+- **Skips are about momentum, not the song.** After skipping the previous song, the odds of skipping again are 2.7 times higher than after a song finished. Audio features add almost nothing once context is known.
+- **Device matters.** I skip 18% of songs on a speaker or cast device and 48% on my phone.
+- **Songs burn out.** Skip probability is lowest at about 10 to 25 previous plays and rises steeply past 50.
+- **Skip model.** Trained on plays up to June 2025 and tested on July 2025 to December 2026: random forest AUC 0.747, logistic regression 0.736, against 0.710 for the rule "did I skip the previous song?".
 
 ## Data
 
@@ -20,6 +33,7 @@ A statistical and machine learning profile of my Spotify library: 4,558 tracks a
 | Exportify | Date added, artist genres, popularity, release date, 30-second preview clip links |
 | Kaggle "Spotify 1.2M+ Songs" and Hugging Face "Spotify Tracks Dataset" | Real Spotify audio features for 1,715 tracks |
 | My own clip analysis | Audio features for the other ~2,800 tracks |
+| Spotify Extended Streaming History | Every play since 2016: time, device, country, how it started and ended (IP addresses are dropped on load) |
 
 Spotify stopped giving new developer apps access to its audio-features endpoint in November 2024, and both public datasets predate that, so songs from about 2022 onward had no features. To fill the gap, `06_preview_features.py` downloads each preview clip and measures tempo, loudness, brightness, rhythm, percussiveness, key and timbre using only numpy and scipy (short-time Fourier transform, mel filterbank, MFCCs, median-filter harmonic/percussive separation, Krumhansl key profiles, onset autocorrelation for tempo). `07_impute_features.py` then learns the mapping from clip features to Spotify's features on the 1,714 tracks that have both and predicts the rest. Cross-validated R² is 0.55 to 0.62 for acousticness, energy, danceability and loudness, and lower for valence, speechiness, instrumentalness, tempo and liveness. Every model includes an indicator for predicted features.
 
@@ -53,10 +67,17 @@ python3 scripts/06_preview_features.py    # download preview clips and compute a
 python3 scripts/07_impute_features.py     # predict Spotify-style features for newer tracks
 python3 scripts/03_ml_suite.py            # all models, figures and results.json
 python3 scripts/04_build_report.py        # results/report.html
+python3 scripts/08_prepare_streaming.py   # clean the streaming history into data/plays.csv.gz
+python3 scripts/09_listening_and_skips.py # listening analysis and skip model
+python3 scripts/10_listening_report.py    # results/listening/report_listening.html
 ```
 
 Steps 01 to 07 need your own exports in `raw/` (see each script's header). To run steps 03 and 04 on the published data, copy the two files in `data/public/` into `data/` first.
 
+The skip label counts a play as skipped when I pressed next or back, or stopped it within 30 seconds, because Spotify's own skipped flag is empty before 2022. The play-level data itself is not published.
+
 ## Next
 
-Spotify's Extended Streaming History (requested December 2026) will add play-level data: when, where and how each song was played. The plan is a skip-prediction model using time of day, shuffle, platform and country, and a look at how listening changed between Hong Kong, London and Santa Barbara.
+- Session-level model: how long a listening session will last
+- Sequence models on the order of songs within a session
+- Whether saving a song to Liked Songs changes how often I skip it

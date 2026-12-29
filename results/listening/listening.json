@@ -1,0 +1,1256 @@
+{
+ "n_plays": 200973,
+ "n_tracks": 17803,
+ "n_artists": 5310,
+ "hours_total": 6269.697465833333,
+ "first": "2016-01-16",
+ "last": "2026-12-20",
+ "skip_rate": 0.42959999601936577,
+ "feature_coverage": 0.7030795181442283,
+ "by_year": {
+  "2016": {
+   "plays": 808,
+   "hours": 20.2724,
+   "skip": 0.4121,
+   "tracks": 192,
+   "artists": 91,
+   "hk_share": 0.9572
+  },
+  "2017": {
+   "plays": 2016,
+   "hours": 41.8078,
+   "skip": 0.5332,
+   "tracks": 505,
+   "artists": 283,
+   "hk_share": 0.9394
+  },
+  "2018": {
+   "plays": 1729,
+   "hours": 51.9153,
+   "skip": 0.3667,
+   "tracks": 441,
+   "artists": 243,
+   "hk_share": 0.955
+  },
+  "2019": {
+   "plays": 5015,
+   "hours": 163.7785,
+   "skip": 0.2967,
+   "tracks": 1030,
+   "artists": 549,
+   "hk_share": 0.9967
+  },
+  "2020": {
+   "plays": 7322,
+   "hours": 179.6335,
+   "skip": 0.4261,
+   "tracks": 1308,
+   "artists": 825,
+   "hk_share": 0.9248
+  },
+  "2021": {
+   "plays": 16066,
+   "hours": 318.9961,
+   "skip": 0.6479,
+   "tracks": 1164,
+   "artists": 604,
+   "hk_share": 0.4516
+  },
+  "2022": {
+   "plays": 26534,
+   "hours": 776.4531,
+   "skip": 0.4871,
+   "tracks": 2016,
+   "artists": 1007,
+   "hk_share": 0.0378
+  },
+  "2023": {
+   "plays": 38081,
+   "hours": 1235.3271,
+   "skip": 0.3862,
+   "tracks": 3736,
+   "artists": 1507,
+   "hk_share": 0.0569
+  },
+  "2024": {
+   "plays": 29571,
+   "hours": 1071.4798,
+   "skip": 0.2856,
+   "tracks": 4907,
+   "artists": 1939,
+   "hk_share": 0.0124
+  },
+  "2025": {
+   "plays": 36192,
+   "hours": 1258.5787,
+   "skip": 0.3974,
+   "tracks": 6064,
+   "artists": 1754,
+   "hk_share": 0.0442
+  },
+  "2026": {
+   "plays": 37639,
+   "hours": 1151.4551,
+   "skip": 0.5,
+   "tracks": 7345,
+   "artists": 2086,
+   "hk_share": 0.0182
+  }
+ },
+ "peak_hour": {
+  "Hong Kong": 19,
+  "US": 13
+ },
+ "top_artists": {
+  "2016": [
+   [
+    "Michael Jackson",
+    2.7
+   ],
+   [
+    "Maroon 5",
+    2.5
+   ],
+   [
+    "George Winston",
+    2.0
+   ],
+   [
+    "Shankar-Ehsaan-Loy",
+    1.6
+   ],
+   [
+    "Shawn Mendes",
+    1.1
+   ]
+  ],
+  "2017": [
+   [
+    "The Chainsmokers",
+    3.3
+   ],
+   [
+    "George Winston",
+    3.2
+   ],
+   [
+    "Ed Sheeran",
+    2.7
+   ],
+   [
+    "Clean Bandit",
+    2.5
+   ],
+   [
+    "Jonas Blue",
+    2.1
+   ]
+  ],
+  "2018": [
+   [
+    "Imagine Dragons",
+    3.4
+   ],
+   [
+    "Ed Sheeran",
+    3.1
+   ],
+   [
+    "Charlie Puth",
+    2.8
+   ],
+   [
+    "Maroon 5",
+    2.8
+   ],
+   [
+    "Adele",
+    2.5
+   ]
+  ],
+  "2019": [
+   [
+    "DNCE",
+    6.4
+   ],
+   [
+    "Lauv",
+    5.9
+   ],
+   [
+    "Imagine Dragons",
+    5.8
+   ],
+   [
+    "Hailee Steinfeld",
+    4.9
+   ],
+   [
+    "Charlie Puth",
+    4.4
+   ]
+  ],
+  "2020": [
+   [
+    "Why Don't We",
+    7.1
+   ],
+   [
+    "Jonas Brothers",
+    6.7
+   ],
+   [
+    "Michael Jackson",
+    5.3
+   ],
+   [
+    "Queen",
+    4.9
+   ],
+   [
+    "Shawn Mendes",
+    3.4
+   ]
+  ],
+  "2021": [
+   [
+    "Khalid",
+    13.2
+   ],
+   [
+    "Ruel",
+    8.2
+   ],
+   [
+    "Bruno Mars",
+    6.4
+   ],
+   [
+    "John Legend",
+    5.7
+   ],
+   [
+    "Olivia Rodrigo",
+    5.7
+   ]
+  ],
+  "2022": [
+   [
+    "Mac Miller",
+    20.3
+   ],
+   [
+    "Khalid",
+    13.3
+   ],
+   [
+    "Fitz and The Tantrums",
+    11.2
+   ],
+   [
+    "Steve Lacy",
+    10.7
+   ],
+   [
+    "Tame Impala",
+    10.3
+   ]
+  ],
+  "2023": [
+   [
+    "Joji",
+    32.2
+   ],
+   [
+    "Mac Miller",
+    32.1
+   ],
+   [
+    "Frank Ocean",
+    27.1
+   ],
+   [
+    "Dominic Fike",
+    27.0
+   ],
+   [
+    "Childish Gambino",
+    25.1
+   ]
+  ],
+  "2024": [
+   [
+    "L.Dre",
+    100.0
+   ],
+   [
+    "Mac Miller",
+    21.5
+   ],
+   [
+    "Coldplay",
+    18.8
+   ],
+   [
+    "Brent Faiyaz",
+    17.6
+   ],
+   [
+    "Frank Ocean",
+    13.4
+   ]
+  ],
+  "2025": [
+   [
+    "Martin Garrix",
+    26.4
+   ],
+   [
+    "Dominic Fike",
+    24.2
+   ],
+   [
+    "Tame Impala",
+    22.0
+   ],
+   [
+    "Coldplay",
+    15.9
+   ],
+   [
+    "The Weeknd",
+    15.8
+   ]
+  ],
+  "2026": [
+   [
+    "Dominic Fike",
+    28.9
+   ],
+   [
+    "Khalid",
+    20.0
+   ],
+   [
+    "Mac Miller",
+    15.6
+   ],
+   [
+    "Lauv",
+    13.8
+   ],
+   [
+    "Joji",
+    12.6
+   ]
+  ]
+ },
+ "top_artists_all": [
+  [
+   "L.Dre",
+   118.8
+  ],
+  [
+   "Mac Miller",
+   100.8
+  ],
+  [
+   "Dominic Fike",
+   96.1
+  ],
+  [
+   "Khalid",
+   84.1
+  ],
+  [
+   "Joji",
+   71.9
+  ],
+  [
+   "Tame Impala",
+   66.8
+  ],
+  [
+   "Coldplay",
+   66.0
+  ],
+  [
+   "Frank Ocean",
+   64.2
+  ],
+  [
+   "The Weeknd",
+   61.0
+  ],
+  [
+   "Kanye West",
+   54.4
+  ],
+  [
+   "Post Malone",
+   54.2
+  ],
+  [
+   "The Neighbourhood",
+   45.9
+  ],
+  [
+   "J. Cole",
+   42.8
+  ],
+  [
+   "Lauv",
+   41.1
+  ],
+  [
+   "Childish Gambino",
+   40.7
+  ]
+ ],
+ "top_tracks_all": [
+  [
+   "16",
+   "Baby Keem",
+   307,
+   9.7
+  ],
+  [
+   "Eastside (with Halsey & Khalid)",
+   "benny blanco",
+   277,
+   9.3
+  ],
+  [
+   "Out of My League",
+   "Fitz and The Tantrums",
+   275,
+   10.2
+  ],
+  [
+   "1-800-273-8255",
+   "Logic",
+   269,
+   8.1
+  ],
+  [
+   "Lucid Dreams",
+   "Juice WRLD",
+   263,
+   8.8
+  ],
+  [
+   "Are You Bored Yet? (feat. Clairo)",
+   "Wallows",
+   250,
+   7.6
+  ],
+  [
+   "Walking On A Dream",
+   "Empire Of The Sun",
+   249,
+   7.8
+  ],
+  [
+   "Mr. Brightside",
+   "The Killers",
+   249,
+   9.6
+  ],
+  [
+   "Pink + White",
+   "Frank Ocean",
+   248,
+   7.3
+  ],
+  [
+   "8TEEN",
+   "Khalid",
+   242,
+   7.0
+  ],
+  [
+   "Hall of Fame (feat. will.i.am)",
+   "The Script",
+   238,
+   4.1
+  ],
+  [
+   "Happier",
+   "Marshmello",
+   236,
+   7.3
+  ],
+  [
+   "The Color Violet",
+   "Tory Lanez",
+   236,
+   9.2
+  ],
+  [
+   "The Less I Know The Better",
+   "Tame Impala",
+   232,
+   7.3
+  ],
+  [
+   "Africa",
+   "TOTO",
+   231,
+   9.6
+  ]
+ ],
+ "sound_by_year": {
+  "2016": {
+   "energy": 0.727,
+   "valence": 0.627,
+   "acousticness": 0.123
+  },
+  "2017": {
+   "energy": 0.663,
+   "valence": 0.503,
+   "acousticness": 0.201
+  },
+  "2018": {
+   "energy": 0.707,
+   "valence": 0.525,
+   "acousticness": 0.165
+  },
+  "2019": {
+   "energy": 0.68,
+   "valence": 0.518,
+   "acousticness": 0.213
+  },
+  "2020": {
+   "energy": 0.65,
+   "valence": 0.55,
+   "acousticness": 0.261
+  },
+  "2021": {
+   "energy": 0.617,
+   "valence": 0.489,
+   "acousticness": 0.27
+  },
+  "2022": {
+   "energy": 0.621,
+   "valence": 0.491,
+   "acousticness": 0.276
+  },
+  "2023": {
+   "energy": 0.596,
+   "valence": 0.453,
+   "acousticness": 0.302
+  },
+  "2024": {
+   "energy": 0.626,
+   "valence": 0.479,
+   "acousticness": 0.259
+  },
+  "2025": {
+   "energy": 0.655,
+   "valence": 0.473,
+   "acousticness": 0.221
+  },
+  "2026": {
+   "energy": 0.623,
+   "valence": 0.473,
+   "acousticness": 0.262
+  }
+ },
+ "discovery": {
+  "2016": {
+   "first_share": 0.2376,
+   "new_tracks": 192,
+   "top50_share": 0.8692
+  },
+  "2017": {
+   "first_share": 0.2217,
+   "new_tracks": 447,
+   "top50_share": 0.683
+  },
+  "2018": {
+   "first_share": 0.2024,
+   "new_tracks": 350,
+   "top50_share": 0.6502
+  },
+  "2019": {
+   "first_share": 0.1781,
+   "new_tracks": 893,
+   "top50_share": 0.5039
+  },
+  "2020": {
+   "first_share": 0.1426,
+   "new_tracks": 1044,
+   "top50_share": 0.3861
+  },
+  "2021": {
+   "first_share": 0.0552,
+   "new_tracks": 887,
+   "top50_share": 0.2351
+  },
+  "2022": {
+   "first_share": 0.0542,
+   "new_tracks": 1438,
+   "top50_share": 0.1895
+  },
+  "2023": {
+   "first_share": 0.0689,
+   "new_tracks": 2622,
+   "top50_share": 0.1743
+  },
+  "2024": {
+   "first_share": 0.0965,
+   "new_tracks": 2854,
+   "top50_share": 0.1334
+  },
+  "2025": {
+   "first_share": 0.0968,
+   "new_tracks": 3504,
+   "top50_share": 0.0834
+  },
+  "2026": {
+   "first_share": 0.0949,
+   "new_tracks": 3572,
+   "top50_share": 0.0769
+  }
+ },
+ "skip_context": {
+  "shuffle": {
+   "0": [
+    0.3791,
+    85864
+   ],
+   "1": [
+    0.4672,
+    115109
+   ]
+  },
+  "platform_group": {
+   "desktop": [
+    0.4429,
+    58364
+   ],
+   "phone": [
+    0.4781,
+    116793
+   ],
+   "speaker_cast": [
+    0.1796,
+    25785
+   ]
+  },
+  "region": {
+   "Hong Kong": [
+    0.4945,
+    30694
+   ],
+   "Travel": [
+    0.6035,
+    6981
+   ],
+   "US": [
+    0.41,
+    163298
+   ]
+  },
+  "prev_skip": {
+   "-1": [
+    0.2529,
+    13724
+   ],
+   "0": [
+    0.334,
+    126458
+   ],
+   "1": [
+    0.6683,
+    60791
+   ]
+  },
+  "reason_start": {
+   "appload": [
+    0.4881,
+    4737
+   ],
+   "backbtn": [
+    0.7894,
+    2517
+   ],
+   "clickrow": [
+    0.6617,
+    31529
+   ],
+   "fwdbtn": [
+    0.681,
+    56238
+   ],
+   "playbtn": [
+    0.5523,
+    6167
+   ],
+   "remote": [
+    0.2751,
+    8558
+   ],
+   "trackdone": [
+    0.1866,
+    90947
+   ]
+  },
+  "weekend": {
+   "0": [
+    0.4378,
+    150628
+   ],
+   "1": [
+    0.4052,
+    50345
+   ]
+  },
+  "offline": {
+   "0": [
+    0.4208,
+    188217
+   ],
+   "1": [
+    0.559,
+    12756
+   ]
+  }
+ },
+ "skip_hour": {
+  "0": 0.3918,
+  "1": 0.4751,
+  "2": 0.4877,
+  "3": 0.5029,
+  "4": 0.3956,
+  "5": 0.3232,
+  "6": 0.268,
+  "7": 0.4268,
+  "8": 0.4702,
+  "9": 0.4373,
+  "10": 0.4352,
+  "11": 0.4112,
+  "12": 0.4508,
+  "13": 0.4277,
+  "14": 0.4642,
+  "15": 0.4281,
+  "16": 0.4471,
+  "17": 0.4206,
+  "18": 0.4656,
+  "19": 0.4471,
+  "20": 0.4806,
+  "21": 0.4079,
+  "22": 0.3373,
+  "23": 0.3913
+ },
+ "skip_session_pos": {
+  "0": 0.2529,
+  "1": 0.4079,
+  "2": 0.4146,
+  "3": 0.4116,
+  "4": 0.4057,
+  "5": 0.4055,
+  "6": 0.4002,
+  "7": 0.3876,
+  "8": 0.4029,
+  "9": 0.401,
+  "10": 0.4104,
+  "11": 0.4142,
+  "12": 0.4148,
+  "13": 0.4163,
+  "14": 0.4213,
+  "15": 0.4227,
+  "16": 0.4185,
+  "17": 0.4312,
+  "18": 0.4127,
+  "19": 0.4358,
+  "20": 0.4257,
+  "21": 0.4291,
+  "22": 0.4438,
+  "23": 0.4522,
+  "24": 0.4288,
+  "25": 0.4457,
+  "26": 0.4561,
+  "27": 0.4548,
+  "28": 0.4553,
+  "29": 0.4472,
+  "30": 0.4585,
+  "31": 0.4596,
+  "32": 0.4444,
+  "33": 0.4444,
+  "34": 0.4462,
+  "35": 0.4255,
+  "36": 0.449,
+  "37": 0.4584,
+  "38": 0.4688,
+  "39": 0.4536,
+  "40": 0.5265
+ },
+ "skip_familiarity": {
+  "0": 0.3874,
+  "1-2": 0.4102,
+  "3-5": 0.4173,
+  "6-10": 0.4213,
+  "11-25": 0.4424,
+  "26-50": 0.4469,
+  "51-100": 0.4394,
+  "100+": 0.418
+ },
+ "model": {
+  "n_train": 145256,
+  "n_test": 55717,
+  "train_skip": 0.41551467753483506,
+  "test_skip": 0.4663208715472836,
+  "features": [
+   "shuffle",
+   "offline",
+   "weekend",
+   "night",
+   "hour_sin",
+   "hour_cos",
+   "log_session_pos",
+   "log_track_prior",
+   "log_artist_prior",
+   "log_days_known",
+   "t_years",
+   "platform_group_desktop",
+   "platform_group_other",
+   "platform_group_speaker_cast",
+   "region_Hong Kong",
+   "region_Travel",
+   "rs_appload",
+   "rs_backbtn",
+   "rs_clickrow",
+   "rs_fwdbtn",
+   "rs_other",
+   "rs_playbtn",
+   "rs_remote",
+   "prev_prev_skipped",
+   "prev_session_start",
+   "energy",
+   "valence",
+   "danceability",
+   "acousticness",
+   "instrumentalness",
+   "speechiness",
+   "loudness",
+   "tempo",
+   "has_features",
+   "is_predicted"
+  ],
+  "results": [
+   {
+    "model": "Random forest",
+    "test_auc": 0.7469,
+    "log_loss": 0.5876,
+    "brier": 0.1996,
+    "accuracy": 0.7137
+   },
+   {
+    "model": "Neural net (MLP)",
+    "test_auc": 0.7439,
+    "log_loss": 0.612,
+    "brier": 0.2082,
+    "accuracy": 0.6927
+   },
+   {
+    "model": "Gradient boosting",
+    "test_auc": 0.7383,
+    "log_loss": 0.606,
+    "brier": 0.2066,
+    "accuracy": 0.7036
+   },
+   {
+    "model": "Lasso logistic",
+    "test_auc": 0.7365,
+    "log_loss": 0.61,
+    "brier": 0.2066,
+    "accuracy": 0.7078
+   },
+   {
+    "model": "Logistic regression",
+    "test_auc": 0.7365,
+    "log_loss": 0.61,
+    "brier": 0.2066,
+    "accuracy": 0.7078
+   },
+   {
+    "model": "Baseline: previous song skipped?",
+    "test_auc": 0.7097,
+    "log_loss": 0.6209,
+    "brier": 0.2111,
+    "accuracy": 0.7121
+   }
+  ],
+  "lasso_C": 1,
+  "lasso_zeroed": [],
+  "hgb_params": {
+   "learning_rate": 0.05,
+   "max_leaf_nodes": 31
+  },
+  "logit": [
+   {
+    "term": "(intercept)",
+    "coef": -0.4867,
+    "se": 0.0066,
+    "p": 0.0,
+    "odds_ratio": 0.6146,
+    "or_lo": 0.6068,
+    "or_hi": 0.6226
+   },
+   {
+    "term": "shuffle",
+    "coef": 0.0242,
+    "se": 0.0068,
+    "p": 0.0004,
+    "odds_ratio": 1.0245,
+    "or_lo": 1.0109,
+    "or_hi": 1.0383
+   },
+   {
+    "term": "offline",
+    "coef": 0.0311,
+    "se": 0.007,
+    "p": 0.0,
+    "odds_ratio": 1.0316,
+    "or_lo": 1.0176,
+    "or_hi": 1.0459
+   },
+   {
+    "term": "weekend",
+    "coef": -0.0247,
+    "se": 0.0066,
+    "p": 0.0002,
+    "odds_ratio": 0.9756,
+    "or_lo": 0.963,
+    "or_hi": 0.9883
+   },
+   {
+    "term": "night",
+    "coef": -0.0252,
+    "se": 0.0078,
+    "p": 0.0013,
+    "odds_ratio": 0.9751,
+    "or_lo": 0.9603,
+    "or_hi": 0.9902
+   },
+   {
+    "term": "hour_sin",
+    "coef": -0.0385,
+    "se": 0.0072,
+    "p": 0.0,
+    "odds_ratio": 0.9623,
+    "or_lo": 0.9488,
+    "or_hi": 0.9759
+   },
+   {
+    "term": "hour_cos",
+    "coef": -0.0146,
+    "se": 0.0081,
+    "p": 0.0698,
+    "odds_ratio": 0.9855,
+    "or_lo": 0.97,
+    "or_hi": 1.0012
+   },
+   {
+    "term": "log_session_pos",
+    "coef": 0.2385,
+    "se": 0.0077,
+    "p": 0.0,
+    "odds_ratio": 1.2693,
+    "or_lo": 1.2504,
+    "or_hi": 1.2886
+   },
+   {
+    "term": "log_track_prior",
+    "coef": 0.0358,
+    "se": 0.0115,
+    "p": 0.0018,
+    "odds_ratio": 1.0364,
+    "or_lo": 1.0134,
+    "or_hi": 1.0599
+   },
+   {
+    "term": "log_artist_prior",
+    "coef": -0.0502,
+    "se": 0.0084,
+    "p": 0.0,
+    "odds_ratio": 0.951,
+    "or_lo": 0.9356,
+    "or_hi": 0.9667
+   },
+   {
+    "term": "log_days_known",
+    "coef": 0.0899,
+    "se": 0.0103,
+    "p": 0.0,
+    "odds_ratio": 1.0941,
+    "or_lo": 1.0724,
+    "or_hi": 1.1163
+   },
+   {
+    "term": "t_years",
+    "coef": -0.1361,
+    "se": 0.0097,
+    "p": 0.0,
+    "odds_ratio": 0.8728,
+    "or_lo": 0.8563,
+    "or_hi": 0.8895
+   },
+   {
+    "term": "platform_group_desktop",
+    "coef": -0.0376,
+    "se": 0.0069,
+    "p": 0.0,
+    "odds_ratio": 0.9631,
+    "or_lo": 0.9501,
+    "or_hi": 0.9762
+   },
+   {
+    "term": "platform_group_other",
+    "coef": 0.0143,
+    "se": 0.0062,
+    "p": 0.022,
+    "odds_ratio": 1.0144,
+    "or_lo": 1.0021,
+    "or_hi": 1.0268
+   },
+   {
+    "term": "platform_group_speaker_cast",
+    "coef": -0.3751,
+    "se": 0.0086,
+    "p": 0.0,
+    "odds_ratio": 0.6872,
+    "or_lo": 0.6757,
+    "or_hi": 0.6989
+   },
+   {
+    "term": "region_Hong Kong",
+    "coef": 0.0489,
+    "se": 0.009,
+    "p": 0.0,
+    "odds_ratio": 1.0501,
+    "or_lo": 1.0318,
+    "or_hi": 1.0688
+   },
+   {
+    "term": "region_Travel",
+    "coef": 0.0607,
+    "se": 0.0065,
+    "p": 0.0,
+    "odds_ratio": 1.0625,
+    "or_lo": 1.0492,
+    "or_hi": 1.0761
+   },
+   {
+    "term": "rs_appload",
+    "coef": 0.2844,
+    "se": 0.006,
+    "p": 0.0,
+    "odds_ratio": 1.329,
+    "or_lo": 1.3135,
+    "or_hi": 1.3446
+   },
+   {
+    "term": "rs_backbtn",
+    "coef": 0.3013,
+    "se": 0.0067,
+    "p": 0.0,
+    "odds_ratio": 1.3516,
+    "or_lo": 1.3341,
+    "or_hi": 1.3694
+   },
+   {
+    "term": "rs_clickrow",
+    "coef": 0.8614,
+    "se": 0.008,
+    "p": 0.0,
+    "odds_ratio": 2.3665,
+    "or_lo": 2.3298,
+    "or_hi": 2.4039
+   },
+   {
+    "term": "rs_fwdbtn",
+    "coef": 0.9968,
+    "se": 0.0087,
+    "p": 0.0,
+    "odds_ratio": 2.7096,
+    "or_lo": 2.664,
+    "or_hi": 2.756
+   },
+   {
+    "term": "rs_other",
+    "coef": 0.041,
+    "se": 0.0055,
+    "p": 0.0,
+    "odds_ratio": 1.0419,
+    "or_lo": 1.0307,
+    "or_hi": 1.0532
+   },
+   {
+    "term": "rs_playbtn",
+    "coef": 0.3683,
+    "se": 0.0061,
+    "p": 0.0,
+    "odds_ratio": 1.4453,
+    "or_lo": 1.4282,
+    "or_hi": 1.4627
+   },
+   {
+    "term": "rs_remote",
+    "coef": 0.2104,
+    "se": 0.0068,
+    "p": 0.0,
+    "odds_ratio": 1.2342,
+    "or_lo": 1.2179,
+    "or_hi": 1.2508
+   },
+   {
+    "term": "prev_prev_skipped",
+    "coef": -0.039,
+    "se": 0.0086,
+    "p": 0.0,
+    "odds_ratio": 0.9617,
+    "or_lo": 0.9457,
+    "or_hi": 0.978
+   },
+   {
+    "term": "prev_session_start",
+    "coef": -0.1924,
+    "se": 0.0079,
+    "p": 0.0,
+    "odds_ratio": 0.825,
+    "or_lo": 0.8122,
+    "or_hi": 0.8379
+   },
+   {
+    "term": "energy",
+    "coef": -0.0067,
+    "se": 0.0119,
+    "p": 0.5756,
+    "odds_ratio": 0.9933,
+    "or_lo": 0.9704,
+    "or_hi": 1.0168
+   },
+   {
+    "term": "valence",
+    "coef": 0.0277,
+    "se": 0.0079,
+    "p": 0.0004,
+    "odds_ratio": 1.0281,
+    "or_lo": 1.0124,
+    "or_hi": 1.0441
+   },
+   {
+    "term": "danceability",
+    "coef": -0.0415,
+    "se": 0.0078,
+    "p": 0.0,
+    "odds_ratio": 0.9594,
+    "or_lo": 0.9449,
+    "or_hi": 0.9741
+   },
+   {
+    "term": "acousticness",
+    "coef": -0.044,
+    "se": 0.0094,
+    "p": 0.0,
+    "odds_ratio": 0.957,
+    "or_lo": 0.9395,
+    "or_hi": 0.9748
+   },
+   {
+    "term": "instrumentalness",
+    "coef": -0.01,
+    "se": 0.0066,
+    "p": 0.1268,
+    "odds_ratio": 0.99,
+    "or_lo": 0.9774,
+    "or_hi": 1.0028
+   },
+   {
+    "term": "speechiness",
+    "coef": -0.012,
+    "se": 0.0067,
+    "p": 0.072,
+    "odds_ratio": 0.9881,
+    "or_lo": 0.9753,
+    "or_hi": 1.0011
+   },
+   {
+    "term": "loudness",
+    "coef": -0.0058,
+    "se": 0.0097,
+    "p": 0.5503,
+    "odds_ratio": 0.9942,
+    "or_lo": 0.9755,
+    "or_hi": 1.0133
+   },
+   {
+    "term": "tempo",
+    "coef": -0.01,
+    "se": 0.0065,
+    "p": 0.1215,
+    "odds_ratio": 0.99,
+    "or_lo": 0.9776,
+    "or_hi": 1.0027
+   },
+   {
+    "term": "has_features",
+    "coef": 0.0008,
+    "se": 0.0083,
+    "p": 0.9252,
+    "odds_ratio": 1.0008,
+    "or_lo": 0.9846,
+    "or_hi": 1.0172
+   },
+   {
+    "term": "is_predicted",
+    "coef": -0.0159,
+    "se": 0.0071,
+    "p": 0.0248,
+    "odds_ratio": 0.9842,
+    "or_lo": 0.9707,
+    "or_hi": 0.998
+   }
+  ],
+  "importance": {
+   "Previous song was skipped": 0.0527,
+   "Started: picked it myself": 0.0461,
+   "Started: skipped previous song": 0.0454,
+   "Later in session": 0.021,
+   "Started: back button": 0.0083,
+   "Started: app opened": 0.0053,
+   "Started: remote/other device": 0.0031,
+   "Shuffle on": 0.003,
+   "Started: play button": 0.0029,
+   "Days since first heard the song": 0.0023,
+   "Times played this song before": 0.0015,
+   "First song of session": 0.0012,
+   "Desktop (vs phone)": 0.0011,
+   "Offline play": 0.0009,
+   "Valence (happiness)": 0.0008
+  },
+  "monthly_auc": {
+   "2025-06-01": NaN,
+   "2025-07-01": 0.725,
+   "2025-08-01": 0.7693,
+   "2025-09-01": 0.7109,
+   "2025-10-01": 0.8137,
+   "2025-11-01": 0.7535,
+   "2025-12-01": 0.7522,
+   "2026-01-01": 0.7312,
+   "2026-02-01": 0.7953,
+   "2026-03-01": 0.7201,
+   "2026-04-01": 0.6827,
+   "2026-05-01": 0.7172,
+   "2026-06-01": 0.7543,
+   "2026-07-01": 0.6535,
+   "2026-08-01": 0.6969,
+   "2026-09-01": 0.751,
+   "2026-10-01": 0.7485,
+   "2026-11-01": 0.6936,
+   "2026-12-01": 0.6832
+  }
+ }
+}
